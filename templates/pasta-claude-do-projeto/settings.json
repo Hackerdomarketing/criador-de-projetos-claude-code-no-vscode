@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "COMANDO-DO-PYTHON-DESTE-COMPUTADOR",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/bloquear-envio-de-segredos.py"]
+          }
+        ]
+      }
+    ]
+  }
+}

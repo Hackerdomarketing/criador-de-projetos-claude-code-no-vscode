@@ -4,7 +4,9 @@
 
 Este agente deve ser consultado AUTOMATICAMENTE quando detectar palavras-chave:
 
-### Triggers de Criação:
+### Triggers de Criação (geral):
+- "cria as pastas de um projeto"
+- "cria as pastas do projeto"
 - "cria um projeto"
 - "novo projeto"
 - "criar um sistema"
@@ -13,6 +15,18 @@ Este agente deve ser consultado AUTOMATICAMENTE quando detectar palavras-chave:
 - "faz um app"
 - "preciso de um"
 - "monta um"
+
+### Triggers de MARKETING:
+- "projeto de marketing"
+- "projeto de copy"
+- "funil do cliente" / "cria o funil"
+- "projeto de VSL"
+- "monta o projeto do cliente"
+- "novo cliente" (no contexto de copy/funil)
+
+### Triggers de Pasta que já existe (modo adotar):
+- "organiza essa pasta" / "já tenho uma pasta"
+- "adota esse projeto" / "coloca o criador nessa pasta"
 
 ### Triggers de Estrutura:
 - "onde coloco"
@@ -24,10 +38,10 @@ Este agente deve ser consultado AUTOMATICAMENTE quando detectar palavras-chave:
 
 ## Ação ao Ativar
 
-1. **LER:** `./AGENTE.md`
-2. **SEGUIR:** As perguntas obrigatórias
-3. **APLICAR:** Estrutura padrão de projetos
-4. **ATUALIZAR:** Memória geral após conclusão
+1. **LER:** `./AGENTE.md` (e `./FORMAS-E-REGRAS-DE-PASTAS.md` se o projeto não for de programação)
+2. **PERGUNTAR:** tipo e local, e só o que faltar sobre o fluxo do trabalho (blocos de até 4 perguntas)
+3. **ADAPTAR:** escolher a forma, passar cada pasta pelo teste e mostrar a árvore antes de criar
+4. **ATUALIZAR:** memória geral após conclusão (só se o dono autorizar)
 
 ---
 
@@ -36,6 +50,7 @@ Este agente deve ser consultado AUTOMATICAMENTE quando detectar palavras-chave:
 | Arquivo | Caminho |
 |---------|---------|
 | Regras do Agente | `./AGENTE.md` |
-| Memória Geral | `~/projetos/.memoria-geral.md` |
-| Design System | `~/projetos/_design-system/MANUAL-DESIGN-UI-UX.md` |
-| Pasta de Backups | `~/projetos/_backups/` |
+| Formas e regras de pastas | `./FORMAS-E-REGRAS-DE-PASTAS.md` |
+| Memória Geral | `~/Documents/VSCODE/.memoria-geral.md` |
+| Design System | `~/Documents/VSCODE/_design-system/MANUAL-DESIGN-UI-UX.md` |
+| Pasta de Backups | `~/Documents/backups-de-projetos/` |

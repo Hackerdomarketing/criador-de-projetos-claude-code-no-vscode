@@ -1,12 +1,14 @@
+# Sistema
 .DS_Store
 *.log
-.env
-.env.*
-credentials.json
-*.pem
-*.key
-node_modules/
-__pycache__/
-*.py[cod]
-/.memoria-*.md
-!templates/.memoria-*.md
+
+# Configuracao local do editor (nao versionar)
+.vscode/
+.idea/
+
+# Arquivos de sessao de desenvolvimento desta skill (nao confundir com os templates)
+/.memoria-do-dia.md
+/.memoria-ultimas-tarefas.md
+
+# Meta-instrucao de quem trabalha na propria skill (nao e template)
+/CLAUDE.md

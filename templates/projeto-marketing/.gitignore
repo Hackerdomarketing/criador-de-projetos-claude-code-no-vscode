@@ -1,0 +1,38 @@
+# Credenciais e segredos — NUNCA subir
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+
+# Sistema
+.DS_Store
+*.log
+
+# Arquivos pesados de mídia bruta (manter no Drive, não no Git)
+*.mp4
+*.mov
+*.zip
+
+# Material confidencial — nunca versionar (só o README da pasta sobe), em qualquer profundidade
+**/_arquivos-confidenciais-fora-do-github/*
+!**/_arquivos-confidenciais-fora-do-github/README.md
+
+# Material bruto no briefing (forma Campanha, também dentro de cada trabalho de um cliente recorrente)
+**/00-briefing/*.png
+**/00-briefing/*.jpg
+**/00-briefing/*.jpeg
+**/00-briefing/*.mp3
+**/00-briefing/*.wav
+**/00-briefing/*.m4a
+**/00-briefing/*.xlsx
+
+# Situação das diretrizes (respostas e caminhos deste computador): não sobe
+.governanca/
+
+# Claude Code: versiona regras, agentes, comandos e gatilhos do projeto; ignora só o que é pessoal
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+CLAUDE.local.md
